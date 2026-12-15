@@ -1,0 +1,52 @@
+//Algorithm for BFS
+Start
+
+Create a queue Q
+Create a boolean array visited[V] and initialize all values to false
+Mark visited[s] = true
+Enqueue s into Q
+While Q is not empty;
+     Dequeue a vertex u from Q
+     Print u
+     For every adjacent vertex v of u;
+           If visited[v] = false, then
+           Mark visited[v] = true
+           Enqueue v into Q
+End While
+End
+
+//Algorithm for DFS- Recursive
+Start
+
+Create a boolean array visited[V] and initialize all values to false
+Call the procedure DFS-Visit(s)
+
+Procedure DFS-Visit(u)
+Start
+Mark visited[u] = true
+Print u
+For every adjacent vertex v of u;
+      If visited[v] = false, then
+      Call DFS-Visit(v)
+    
+End
+
+End
+
+//Algorithm for DFS- Iterative
+Start
+
+Create a stack S
+Create a boolean array visited[V] and initialize all values to false
+Push s onto stack S
+Mark visited[s] = true
+While S is not empty;
+      Pop a vertex u from S
+     Print u
+     For every adjacent vertex v of u;
+         If visited[v] = false, then
+         Mark visited[v] = true
+         Push v onto stack S
+End While
+
+End
